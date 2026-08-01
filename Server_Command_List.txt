@@ -1,0 +1,90 @@
+[14:55:09 INFO]: /advancement (grant|revoke)
+[14:55:09 INFO]: /attribute <target> <attribute> (get|base|modifier)
+[14:55:09 INFO]: /execute (run|if|unless|as|at|store|positioned|rotated|facing|align|anchored|in|summon|on)
+[14:55:09 INFO]: /bossbar (add|remove|list|set|get)
+[14:55:09 INFO]: /clear [<targets>]
+[14:55:09 INFO]: /clone (<begin>|from)
+[14:55:09 INFO]: /damage <target> <amount> [<damageType>]
+[14:55:09 INFO]: /data (merge|get|remove|modify)
+[14:55:09 INFO]: /datapack (enable|disable|list|create)
+[14:55:09 INFO]: /debug (start|stop|function)
+[14:55:09 INFO]: /defaultgamemode <gamemode>
+[14:55:09 INFO]: /dialog (show|clear)
+[14:55:09 INFO]: /difficulty [peaceful|easy|normal|hard]
+[14:55:09 INFO]: /effect (clear|give)
+[14:55:09 INFO]: /me <action>
+[14:55:09 INFO]: /enchant <targets> <enchantment> [<level>]
+[14:55:09 INFO]: /experience (add|set|query)
+[14:55:09 INFO]: /xp -> experience
+[14:55:09 INFO]: /fill <from> <to> <block> [outline|hollow|destroy|strict|replace|keep]
+[14:55:09 INFO]: /fillbiome <from> <to> <biome> [replace]
+[14:55:09 INFO]: /forceload (add|remove|query)
+[14:55:09 INFO]: /function <name> [<arguments>|with]
+[14:55:09 INFO]: /gamemode <gamemode> [<target>]
+[14:55:09 INFO]: /gamerule (global_sound_events|minecraft:global_sound_events|spawn_patrols|minecraft:spawn_patrols|immediate_respawn|minecraft:immediate_respawn|max_snow_accumulation_height|minecraft:max_snow_accumulation_height|players_nether_portal_default_delay|minecraft:players_nether_portal_default_delay|advance_weather|minecraft:advance_weather|universal_anger|minecraft:universal_anger|respawn_radius|minecraft:respawn_radius|players_sleeping_percentage|minecraft:players_sleeping_percentage|spectators_generate_chunks|minecraft:spectators_generate_chunks|forgive_dead_players|minecraft:forgive_dead_players|reduced_debug_info|minecraft:reduced_debug_info|random_tick_speed|minecraft:random_tick_speed|fire_damage|minecraft:fire_damage|show_death_messages|minecraft:show_death_messages|show_advancement_messages|minecraft:show_advancement_messages|max_block_modifications|minecraft:max_block_modifications|send_command_feedback|minecraft:send_command_feedback|max_entity_cramming|minecraft:max_entity_cramming|block_drops|minecraft:block_drops|water_source_conversion|minecraft:water_source_conversion|limited_crafting|minecraft:limited_crafting|max_command_forks|minecraft:max_command_forks|keep_inventory|minecraft:keep_inventory|locator_bar|minecraft:locator_bar|ender_pearls_vanish_on_death|minecraft:ender_pearls_vanish_on_death|drowning_damage|minecraft:drowning_damage|pvp|minecraft:pvp|allow_entering_nether_using_portals|minecraft:allow_entering_nether_using_portals|freeze_damage|minecraft:freeze_damage|command_block_output|minecraft:command_block_output|advance_time|minecraft:advance_time|raids|minecraft:raids|lava_source_conversion|minecraft:lava_source_conversion|entity_drops|minecraft:entity_drops|players_nether_portal_creative_delay|minecraft:players_nether_portal_creative_delay|mob_drops|minecraft:mob_drops|tnt_explosion_drop_decay|minecraft:tnt_explosion_drop_decay|elytra_movement_check|minecraft:elytra_movement_check|projectiles_can_break_blocks|minecraft:projectiles_can_break_blocks|mob_griefing|minecraft:mob_griefing|spawn_monsters|minecraft:spawn_monsters|spawn_wandering_traders|minecraft:spawn_wandering_traders|block_explosion_drop_decay|minecraft:block_explosion_drop_decay|spawn_phantoms|minecraft:spawn_phantoms|max_command_sequence_length|minecraft:max_command_sequence_length|spawn_mobs|minecraft:spawn_mobs|fall_damage|minecraft:fall_damage|spread_vines|minecraft:spread_vines|spawn_wardens|minecraft:spawn_wardens|natural_health_regeneration|minecraft:natural_health_regeneration|spawner_blocks_work|minecraft:spawner_blocks_work|player_movement_check|minecraft:player_movement_check|fire_spread_radius_around_player|minecraft:fire_spread_radius_around_player|mob_explosion_drop_decay|minecraft:mob_explosion_drop_decay|tnt_explodes|minecraft:tnt_explodes|command_blocks_work|minecraft:command_blocks_work|log_admin_commands|minecraft:log_admin_commands)
+[14:55:09 INFO]: /give <targets> <item> [<count>]
+[14:55:09 INFO]: /help [<command>]
+[14:55:09 INFO]: /item (replace|modify)
+[14:55:09 INFO]: /kick <targets> [<reason>]
+[14:55:09 INFO]: /kill [<targets>]
+[14:55:09 INFO]: /list [uuids]
+[14:55:09 INFO]: /locate (structure|biome|poi)
+[14:55:09 INFO]: /loot (replace|insert|give|spawn)
+[14:55:09 INFO]: /msg <targets> <message>
+[14:55:09 INFO]: /tell -> msg
+[14:55:09 INFO]: /w -> msg
+[14:55:09 INFO]: /swing [<targets>]
+[14:55:09 INFO]: /particle <name> [<pos>]
+[14:55:09 INFO]: /place (feature|jigsaw|structure|template)
+[14:55:09 INFO]: /playsound <sound> [master|music|record|weather|block|hostile|neutral|player|ambient|voice|ui]
+[14:55:09 INFO]: /random (value|roll|reset)
+[14:55:09 INFO]: /reload
+[14:55:09 INFO]: /recipe (give|take)
+[14:55:09 INFO]: /fetchprofile (name|id|entity)
+[14:55:09 INFO]: /return (<value>|fail|run)
+[14:55:09 INFO]: /ride <target> (mount|dismount)
+[14:55:09 INFO]: /rotate <target> (<rotation>|facing)
+[14:55:09 INFO]: /say <message>
+[14:55:09 INFO]: /schedule (function|clear)
+[14:55:09 INFO]: /scoreboard (objectives|players)
+[14:55:09 INFO]: /seed
+[14:55:09 INFO]: /version
+[14:55:09 INFO]: /setblock <pos> <block> [destroy|keep|replace|strict]
+[14:55:09 INFO]: /spawnpoint [<targets>]
+[14:55:09 INFO]: /setworldspawn [<pos>]
+[14:55:09 INFO]: /spectate [<target>]
+[14:55:09 INFO]: /spreadplayers <center> <spreadDistance> <maxRange> (<respectTeams>|under)
+[14:55:09 INFO]: /stopsound <targets> [*|master|music|record|weather|block|hostile|neutral|player|ambient|voice|ui]
+[14:55:09 INFO]: /stopwatch (create|query|restart|remove)
+[14:55:09 INFO]: /summon <entity> [<pos>]
+[14:55:09 INFO]: /tag <targets> (add|remove|list)
+[14:55:09 INFO]: /team (list|add|remove|empty|join|leave|modify)
+[14:55:09 INFO]: /teammsg <message>
+[14:55:09 INFO]: /tm -> teammsg
+[14:55:09 INFO]: /teleport (<location>|<destination>|<targets>)
+[14:55:09 INFO]: /tp -> teleport
+[14:55:09 INFO]: /tellraw <targets> <message>
+[14:55:09 INFO]: /test (run|runmultiple|runthese|runclosest|runthat|runfailed|verify|locate|resetclosest|resetthese|resetthat|clearthat|clearthese|clearall|stop|pos|create)
+[14:55:09 INFO]: /tick (query|rate|step|sprint|unfreeze|freeze)
+[14:55:09 INFO]: /time (set|add|pause|resume|rate|query|of)
+[14:55:09 INFO]: /title <targets> (clear|reset|title|subtitle|actionbar|times)
+[14:55:09 INFO]: /trigger <objective> [add|set]
+[14:55:09 INFO]: /waypoint (list|modify)
+[14:55:09 INFO]: /weather (clear|rain|thunder)
+[14:55:09 INFO]: /worldborder (add|set|center|damage|get|warning)
+[14:55:09 INFO]: /jfr (start|stop)
+[14:55:09 INFO]: /ban-ip <target> [<reason>]
+[14:55:09 INFO]: /banlist [ips|players]
+[14:55:09 INFO]: /ban <targets> [<reason>]
+[14:55:09 INFO]: /deop <targets>
+[14:55:09 INFO]: /op <targets>
+[14:55:09 INFO]: /pardon <targets>
+[14:55:09 INFO]: /pardon-ip <target>
+[14:55:09 INFO]: /perf (start|stop)
+[14:55:09 INFO]: /save-all [flush]
+[14:55:09 INFO]: /save-off
+[14:55:09 INFO]: /save-on
+[14:55:09 INFO]: /setidletimeout <minutes>
+[14:55:09 INFO]: /stop
+[14:55:09 INFO]: /transfer <hostname> [<port>]
+[14:55:09 INFO]: /whitelist (on|off|list|add|remove|reload)

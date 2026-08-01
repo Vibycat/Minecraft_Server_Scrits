@@ -1,0 +1,100 @@
+# Updated Commands for Modular Use 
+
+
+
+def Gift(mcr, player, items):
+    """
+    Give one or multiple items to a player.
+
+    PARAMETERS:
+    - mcr: active MCRcon connection
+    - player (str): target player name
+    - items:
+        Accepts:
+        - Single item: ["minecraft:iron_helmet", 1]
+        - List of items: [["minecraft:stone", 64], ["minecraft:torch", 64]]
+        - Dict format:
+            {
+                "minecraft:iron_helmet": 1,
+                "minecraft:torch": 64
+            }
+
+    EXAMPLES:
+
+    Gift(mcr, "Vibycat", ["minecraft:iron_helmet", 1])
+
+    Gift(mcr, "Vibycat", [
+        ["minecraft:stone", 64],
+        ["minecraft:torch", 64]
+    ])
+
+    Gift(mcr, "Vibycat", {
+        "minecraft:iron_helmet": 1,
+        "minecraft:torch": 64
+    })
+    """
+
+    # Normalize input → always becomes list of [item, count]
+    normalized_items = []
+
+    if isinstance(items, dict):
+        for item, count in items.items():
+            normalized_items.append([item, count])
+
+    elif isinstance(items, list):
+        # Check if it's a single item
+        if isinstance(items[0], str):
+            normalized_items.append(items)
+        else:
+            normalized_items = items
+
+    else:
+        raise ValueError("Invalid item format")
+
+    # Execute commands
+    for item_name, count in normalized_items:
+        cmd = f"give {player} {item_name} {count}"
+        response = mcr.command(cmd)
+        print(f"[GIVE] {cmd} -> {response}")
+
+
+
+
+
+        def tp_player(mcr, player, location):
+    """
+    Teleport player to a location.
+
+    PARAMETERS:
+    - mcr: active MCRcon connection
+    - player (str)
+    - location:
+        Accepts:
+        - Tuple: (x, y, z)
+        - List: [x, y, z]
+        - String: "100 64 100"
+
+    EXAMPLES:
+
+    tp_player(mcr, "Vibycat", (100, 64, 100))
+    tp_player(mcr, "Vibycat", [100, 64, 100])
+    tp_player(mcr, "Vibycat", "100 64 100")
+    """
+
+    if isinstance(location, (list, tuple)):
+        if len(location) != 3:
+            raise ValueError("Location must have 3 values (x, y, z)")
+        x, y, z = location
+
+    elif isinstance(location, str):
+        parts = location.split()
+        if len(parts) != 3:
+            raise ValueError("Location string must be 'x y z'")
+        x, y, z = parts
+
+    else:
+        raise ValueError("Invalid location format")
+
+    cmd = f"tp {player} {x} {y} {z}"
+    response = mcr.command(cmd)
+    print(f"[TP] {cmd} -> {response}")
